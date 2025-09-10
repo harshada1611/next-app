@@ -21,7 +21,7 @@ It demonstrates best practices for building fast, scalable, and SEO-friendly web
 Clone the repo and install dependencies:
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
+git clone https://github.com/harshada1611/next-app.git
 cd your-repo
 npm install
 npm run dev
